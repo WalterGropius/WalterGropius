@@ -45,7 +45,7 @@ I'm Eliáš Bauer, a creative developer and mad scientist standing at the nexus 
 | **Pilsner Urquell Fest projections** | Live projection-mapping animations for the 2025 festival | [portfolio](https://zenbau.haus) |
 | **Vlak LED wall** | Real-time Unreal Engine LED-wall virtual production for a Czech feature film | [portfolio](https://zenbau.haus) |
 | **ARGMAX** | Open-source AI strategy game on a deterministic, integer-only C# simulation shared by server, client, and ML gym | [portfolio](https://zenbau.haus) |
-| **zenbau.haus** | This site: Next.js and React Three Fiber, Gaussian-splat heroes, WebGPU experiments | [source](https://github.com/WalterGropius/nextwebsite2.0) |
+| **zenbau.haus** | Next.js and React Three Fiber, Gaussian-splat heroes, WebGPU experiments | [source](https://github.com/WalterGropius/nextwebsite2.0) |
 
 ## 🕰 XR timeline
 
